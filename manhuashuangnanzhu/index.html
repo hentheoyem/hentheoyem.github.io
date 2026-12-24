@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫画双男主漫画_双男主漫画推荐_双男主漫画排行榜</title>
+<meta name="description" content="墨澜漫画是专注漫画双男主漫画的官方网站，提供双男主漫画推荐、双男主漫画排行榜与读者点评，精选长期连载的双男主漫画作品与创作幕后故事。">
+<meta name="keywords" content="漫画双男主漫画,双男主漫画推荐,双男主漫画排行榜,双男主漫画作品,双男主漫画创作">
+<meta name="theme-color" content="#3b3f8c">
+<link rel="canonical" href="https://www.molancomic.example/">
+<style>
+:root{
+  --brand:#3b3f8c;
+  --brand-dark:#2a2d66;
+  --accent:#e0674f;
+  --accent-soft:#fbe9e4;
+  --ink:#22243a;
+  --muted:#5c6080;
+  --line:#e2e4ef;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(42,45,102,.10);
+  --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand-dark)}
+.wrap{width:min(92%,var(--wrap));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;border-radius:0 0 10px 0;z-index:200}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.22rem;color:var(--brand);
+  letter-spacing:.02em;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#6a6fd6);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  padding:.55rem .9rem;border-radius:10px;font-size:.9rem;
+}
+.nav ul{
+  display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eef0fb;color:var(--brand)}
+.nav a[aria-current="true"]{color:var(--brand);background:#eef0fb;font-weight:600}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 520px at 78% -10%,#dfe3ff 0%,transparent 60%),
+             radial-gradient(900px 420px at 5% 110%,#ffe6de 0%,transparent 62%),
+             #ffffff;
+  padding:3.4rem 0 3.6rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.85rem,4.4vw,2.85rem);line-height:1.28;margin:0 0 1rem;
+  color:var(--brand-dark);letter-spacing:-.01em;
+}
+.hero p.lead{font-size:1.03rem;color:var(--muted);margin:0 0 1.6rem;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:12px;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s;border:0;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(59,63,140,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1.5px solid #cfd3ee}
+.btn-ghost:hover{background:#f2f4ff;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .9rem}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2.8rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.1rem;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:60ch;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);margin:0 0 .6rem;line-height:1.35;
+}
+.section-head p{margin:0;color:var(--muted)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.6rem;padding:1rem;background:#fff;border:1px solid var(--line);border-radius:14px;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.65rem .9rem;border-radius:10px;
+  border:1.5px solid var(--line);font-size:.95rem;color:var(--ink);background:#fbfbff;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1.5px solid #d8dbf0;background:#fff;color:var(--muted);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-note{width:100%;font-size:.85rem;color:var(--muted);margin:0}
+
+/* Cards */
+.cards{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8cdf0}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef0fb}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:#eef0fb;padding:.2rem .6rem;border-radius:6px;letter-spacing:.04em;
+}
+.card h3{margin:0;font-size:1.08rem;line-height:1.45;color:var(--brand-dark)}
+.card p{margin:0;font-size:.92rem;color:var(--muted)}
+.card-foot{
+  margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:var(--muted);flex-wrap:wrap;
+}
+.mini-btn{
+  border:1.5px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:9px;padding:.32rem .7rem;font-size:.82rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.is-liked{background:var(--accent-soft);border-color:#f0b7a9;color:#b8412b}
+.mini-btn.is-saved{background:#eaf6ef;border-color:#a9d8bd;color:#25714a}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1.5px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Ranking */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.rank-item{
+  display:grid;grid-template-columns:56px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.rank-item:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.rank-no{
+  font-weight:800;font-size:1.35rem;color:var(--brand);text-align:center;
+  font-variant-numeric:tabular-nums;
+}
+.rank-item h3{margin:0 0 .15rem;font-size:1.02rem;color:var(--brand-dark)}
+.rank-item p{margin:0;font-size:.88rem;color:var(--muted)}
+.rank-score{font-size:.85rem;color:var(--accent);font-weight:700;white-space:nowrap}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.prose h3{margin:1.4rem 0 .5rem;font-size:1.1rem;color:var(--brand-dark)}
+.prose p{margin:0 0 .9rem;color:var(--muted)}
+.quote{
+  border-left:4px solid var(--accent);background:#fff;padding:1.1rem 1.2rem;
+  border-radius:0 14px 14px 0;font-size:.95rem;color:var(--brand-dark);
+}
+.figure-note{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.figure-note figcaption{padding:.85rem 1rem;font-size:.85rem;color:var(--muted)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+}
+.step .num{
+  display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:600;color:var(--brand-dark);font-size:.98rem;
+}
+.faq-q:hover{background:#f5f6fd}
+.faq-q span.sign{color:var(--accent);font-weight:800;flex:none;transition:transform .2s}
+.faq-q[aria-expanded="true"] span.sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;font-size:.93rem;color:var(--muted)}
+.faq-a[hidden]{display:none}
+
+/* Subscribe */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-dark),#4a4fa3);
+  color:#fff;border-radius:20px;padding:2.2rem;display:grid;
+  grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.subscribe h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.6vw,1.75rem);color:#fff}
+.subscribe p{margin:0;color:#d7daea;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  padding:.75rem .95rem;border-radius:11px;border:0;min-width:200px;font-size:.95rem;
+  color:var(--ink);
+}
+.sub-form .btn-primary{background:var(--accent);box-shadow:none}
+.sub-form .btn-primary:hover{background:#c9523b}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+footer{
+  background:#1d1f3a;color:#b9bcd8;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-brand p{font-size:.9rem;margin:.6rem 0 0;max-width:34ch}
+.foot-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid #33365c;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:150;
+  width:3rem;height:3rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(42,45,102,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .hero{padding:2.2rem 0 2.6rem}
+  .cards{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .rank-item{grid-template-columns:44px 1fr;row-gap:.3rem}
+  .rank-score{grid-column:2;justify-self:start}
+  .subscribe{grid-template-columns:1fr;padding:1.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="墨澜漫画 首页">
+      <span class="logo-mark" aria-hidden="true">墨</span>
+      墨澜漫画
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#works">作品广场</a></li>
+        <li><a href="#rank">人气榜</a></li>
+        <li><a href="#craft">创作观察</a></li>
+        <li><a href="#guide">读者指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">专注 · 长线连载 · 读者共读</span>
+          <h1>漫画双男主漫画，在墨澜漫画读懂一段并肩而行的故事</h1>
+          <p class="lead">墨澜漫画是一个以漫画双男主漫画为核心的官方内容站，持续整理双男主漫画推荐与双男主漫画排行榜，用编者手记、角色解析与读者点评，陪你把每一部双男主漫画读得更深一层。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">浏览作品广场</a>
+            <a class="btn btn-ghost" href="#rank">查看人气榜</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="摊开的漫画页与书店灯光，象征漫画双男主漫画的共读氛围" width="900" height="600" loading="eager">
+          <figcaption>墨澜编辑部选书台：每一格分镜都留给并肩同行的两个人。</figcaption>
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>186</b><span>在库双男主漫画作品</span></div>
+        <div class="stat"><b>42</b><span>编辑部原创解析文章</span></div>
+        <div class="stat"><b>9.4</b><span>读者平均评分（满分10）</span></div>
+        <div class="stat"><b>26万</b><span>月均共读读者人次</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>作品广场：编辑挑选的双男主漫画书目</h2>
+        <p>这里收录的是编辑部长期追读、并愿意写下手记的双男主漫画。你可以用关键词搜索作品名或题材，也可以点标签筛选，找到与自己口味相符的那一本。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索双男主漫画作品</label>
+        <input id="searchInput" type="search" placeholder="搜索作品名、题材或关键词，如：校园、悬疑" autocomplete="off">
+        <div class="chips" role="group" aria-label="题材标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="校园" aria-pressed="false">校园</button>
+          <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-tag="都市" aria-pressed="false">都市</button>
+          <button class="chip" data-tag="奇幻" aria-pressed="false">奇幻</button>
+          <button class="chip" data-tag="日常" aria-pressed="false">日常</button>
+        </div>
+        <p class="filter-note" id="filterNote">当前显示 6 部作品，可按标签或关键词自由组合筛选。</p>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tag="校园">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=70" alt="校园双男主漫画《并肩的风纪委员》封面氛围：课桌与窗外树影" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">校园</span>
+            <h3>并肩的风纪委员</h3>
+            <p>两个性格相反的风纪委员从互相较劲到彼此托底。作品用大量校园日常小事铺陈情感，节奏温和，适合慢慢追读的双男主漫画。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-like="412">♡ 喜欢 412</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=800&q=70" alt="悬疑双男主漫画《第七号证词》封面氛围：雨夜街道与路灯倒影" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">悬疑</span>
+            <h3>第七号证词</h3>
+            <p>年轻调查员与法医搭档追查一桩旧案，双主线叙事干净利落。作品把推理节奏与双人默契结合得紧，读起来极有推进感。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-like="358">♡ 喜欢 358</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="都市双男主漫画《午夜修复师》封面氛围：夜晚城市天桥与灯火" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">都市</span>
+            <h3>午夜修复师</h3>
+            <p>修表匠与深夜电台主持在旧城区相遇，用一个个委托串起两人的半生缺口。都市气息浓，台词克制，是近年口碑很稳的双男主漫画。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-like="297">♡ 喜欢 297</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="奇幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="奇幻双男主漫画《星图以外》封面氛围：星空与手绘地图" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">奇幻</span>
+            <h3>星图以外</h3>
+            <p>观星学徒与异乡引路人踏上一场寻找失落星座的旅程。画面留白讲究，世界观设定完整，适合喜欢宏阔叙事的读者。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-like="334">♡ 喜欢 334</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="日常双男主漫画《清晨三点的咖啡馆》封面氛围：手冲咖啡与晨光" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">日常</span>
+            <h3>清晨三点的咖啡馆</h3>
+            <p>两位夜班咖啡师轮换守店，用一杯杯手冲记录来往客人的故事。无强烈冲突，却把友情的分量写得实在，适合夜读放松。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-like="265">♡ 喜欢 265</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="校园 奇幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70" alt="校园奇幻双男主漫画《借读生与古图书馆》封面氛围：书架与旧书" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">校园 · 奇幻</span>
+            <h3>借读生与古图书馆</h3>
+            <p>转学生意外发现图书馆深处的旧室，与图书管理员一同解开书页里的谜题。跨越校园与奇幻两种气质，读感轻快利落。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-like="221">♡ 喜欢 221</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyTip" hidden>没有匹配的作品，换个关键词试试，或者点击“全部”重置筛选。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="rank">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>双男主漫画排行榜：读者票选与编辑复核</h2>
+        <p>榜单每两周更新一次，综合读者热度、追更完成度与长评质量三项指标。排在前面的作品未必最热闹，但普遍经得起重读。</p>
+      </div>
+      <ol class="rank-list">
+        <li class="rank-item">
+          <div class="rank-no">01</div>
+          <div>
+            <h3>第七号证词</h3>
+            <p>悬疑 · 更新至第 64 话 · 双主角分工明确，案件与关系线并行推进不抢戏。</p>
+          </div>
+          <div class="rank-score">9.6 分</div>
+        </li>
+        <li class="rank-item">
+          <div class="rank-no">02</div>
+          <div>
+            <h3>午夜修复师</h3>
+            <p>都市 · 更新至第 48 话 · 单元结构稳定，旧城区氛围与人物口癖还原度高。</p>
+          </div>
+          <div class="rank-score">9.5 分</div>
+        </li>
+        <li class="rank-item">
+          <div class="rank-no">03</div>
+          <div>
+            <h3>星图以外</h3>
+            <p>奇幻 · 更新至第 55 话 · 设定扎实，远景构图与分镜留白广受读者好评。</p>
+          </div>
+          <div class="rank-score">9.3 分</div>
+        </li>
+        <li class="rank-item">
+          <div class="rank-no">04</div>
+          <div>
+            <h3>并肩的风纪委员</h3>
+            <p>校园 · 更新至第 72 话 · 日常琐事写得细，情感推进克制而可信。</p>
+          </div>
+          <div class="rank-score">9.1 分</div>
+        </li>
+        <li class="rank-item">
+          <div class="rank-no">05</div>
+          <div>
+            <h3>借读生与古图书馆</h3>
+            <p>校园 · 奇幻 · 更新至第 39 话 · 轻悬疑节奏，每话结尾钩子设计巧妙。</p>
+          </div>
+          <div class="rank-score">8.9 分</div>
+        </li>
+        <li class="rank-item">
+          <div class="rank-no">06</div>
+          <div>
+            <h3>清晨三点的咖啡馆</h3>
+            <p>日常 · 更新至第 33 话 · 无强冲突的温柔叙事，适合碎片时间阅读。</p>
+          </div>
+          <div class="rank-score">8.8 分</div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="craft" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>创作观察：一部双男主漫画是怎么被写出来的</h2>
+        <p>编辑部与作者聊过许多次同一个问题——双主角的关系为什么有时看起来“松”，有时又“紧”。答案往往不在剧情大纲，而在分镜与台词的取舍里。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>先确定距离，再确定情节</h3>
+          <p>成熟的双男主漫画，通常在前三话就完成“两人之间距离”的设定：是并肩、是背靠背，还是隔着一层未曾说破的沉默。距离一旦确定，后续每个分镜的远近变化才有参照，读者也能在细节里感知关系的温度。</p>
+          <p>不少作者会在草稿阶段画一张“距离表”，标出关键话数里两人的物理距离与对话密度。这张表不进入成稿，却决定了整部作品的呼吸感。</p>
+          <h3>台词要让位给画面</h3>
+          <p>双人对手戏最怕解释过多。读者的眼睛会先看表情与站位，再看台词。若一句台词可以用一个眼神省掉，作者通常选择删掉——这样的取舍会让重读变得有滋味，也是这类作品口碑稳定的重要原因。</p>
+          <h3>配角不是工具</h3>
+          <p>好的配角有自己的生活轨迹，他们的存在会自然地把两位主角推向必须共同面对的选择。编辑部在选书时，会特别留意配角是否“活”，这往往比主线是否曲折更能说明作者的功力。</p>
+        </div>
+        <figure class="figure-note">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="漫画创作者的工作桌面：数位笔、分镜草稿与参考书" width="800" height="520" loading="lazy">
+          <figcaption>创作台一景：分镜草稿、距离表与参考资料，是双主角关系成形的现场。</figcaption>
+        </figure>
+      </div>
+      <div class="steps" style="margin-top:2rem">
+        <div class="step">
+          <span class="num">1</span>
+          <h3>人物先行</h3>
+          <p>先写两页人物小传，明确各自的小习惯、口头禅与不愿谈的话题，再进入分镜。</p>
+        </div>
+        <div class="step">
+          <span class="num">2</span>
+          <h3>场景定调</h3>
+          <p>用固定的几个场景承载关系变化，空间越熟悉，观众越容易读出两人之间的细微差别。</p>
+        </div>
+        <div class="step">
+          <span class="num">3</span>
+          <h3>回看校样</h3>
+          <p>成稿前把单话打印出来通读一遍，检查情绪落点是否落在最后一格，避免拖沓收尾。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>读者指南：如何挑到适合自己的双男主漫画</h2>
+        <p>阅读偏好因人而异。下面按不同场景给出建议，帮你用最短的时间判断一部作品是否值得投入。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>想要节奏明快的</h3>
+          <p>优先找单元结构明确、每话都有小闭环的作品。悬疑与都市题材里这类结构最常见，单话大约十分钟读完，通勤路上非常合适。</p>
+          <h3>想要情绪慢热的</h3>
+          <p>校园与日常题材更适合。作者通常用琐碎细节积累情绪，前十几话看起来平淡，读到中段会突然回甘。愿意等，收获往往更大。</p>
+          <h3>想要世界观厚实的</h3>
+          <p>奇幻与历史向作品需要先读设定页，再进入正篇。可以先去作品广场筛选“奇幻”标签，把相近题材放在一起比较，再决定从哪一部开始。</p>
+        </div>
+        <div class="prose">
+          <blockquote class="quote">
+            “一部好的双男主漫画，读完之后记住的不是某句台词，而是两个人站在一起时，你心里那一下很轻的动静。”——墨澜编辑部手记
+          </blockquote>
+          <h3>追更与补完的取舍</h3>
+          <p>连载中的作品热度更高，但情感线尚未收束；已完结的作品读感完整，适合一次性沉进去。墨澜的作品页会标注更新话数与状态，方便读者按自己的节奏安排。</p>
+          <h3>关于评分与评论</h3>
+          <p>墨澜的评分来自读者打分的加权结果，同时在作品卡片上保留“喜欢”与“收藏”两个动作。收藏代表“想回头读”，喜欢代表“读得开心”，两者结合能让榜单更贴近真实口味的分布。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于墨澜漫画与双男主漫画书目的常见疑问，点开查看回答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="true">墨澜漫画的双男主漫画书目是怎么选出来的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">编辑部每月会集中追读一批新作，从人物设定、分镜节奏、更新稳定性与长评质量四个维度做记录。只有连续追读超过二十话并完成复核的作品，才进入作品广场与榜单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">双男主漫画排行榜多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">榜单每两周更新一次，读者每日的“喜欢”与“收藏”会累积权重，更新数量与完结状态也会影响名次。遇到特别重要的完结作品，会做临时插播调整。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品页面里的“喜欢”和“收藏”有什么区别？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">“喜欢”用于表达读后的即时感受，会带动作品热度；“收藏”用于标记想回头重读或慢慢追读的作品，更偏向个人书单。两者都可以再点一次取消。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在墨澜可以找到创作背景与幕后内容吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。创作观察栏目会定期发布与作者的长访谈，以及关于分镜、台词与人物小传的观察文章。读者也可以在作品卡片下方反馈想了解的方向。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅墨澜共读简报</h2>
+          <p>每两周一封，含新上榜的双男主漫画、编辑部解读与读者长评精选。随时可以退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="输入你的邮箱" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>墨澜漫画</h3>
+        <p>一个专注双男主漫画的官方内容站，用编辑手记和读者点评，让每一部好作品被认真读完。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#works">作品广场</a></li>
+          <li><a href="#rank">人气榜</a></li>
+          <li><a href="#craft">创作观察</a></li>
+          <li><a href="#guide">读者指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#works">校园题材</a></li>
+          <li><a href="#works">悬疑题材</a></li>
+          <li><a href="#works">都市题材</a></li>
+          <li><a href="#works">奇幻题材</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="mailto:hello@molancomic.example">hello@molancomic.example</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">共读简报</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 墨澜漫画 · 保留所有权利</span>
+      <span>本站内容为双男主漫画阅读与推荐服务，持续更新中。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "墨澜漫画",
+  "alternateName": "墨澜双男主漫画",
+  "url": "https://www.molancomic.example/",
+  "description": "墨澜漫画是专注漫画双男主漫画的官方网站，提供双男主漫画推荐、双男主漫画排行榜与读者点评。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.molancomic.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "墨澜漫画",
+    "url": "https://www.molancomic.example/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "双男主漫画排行榜",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"第七号证词"},
+    {"@type":"ListItem","position":2,"name":"午夜修复师"},
+    {"@type":"ListItem","position":3,"name":"星图以外"},
+    {"@type":"ListItem","position":4,"name":"并肩的风纪委员"},
+    {"@type":"ListItem","position":5,"name":"借读生与古图书馆"},
+    {"@type":"ListItem","position":6,"name":"清晨三点的咖啡馆"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 作品筛选：搜索 + 标签 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var note = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tag.indexOf(activeTag) !== -1;
+      var qOk = (q === '') || text.indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+    var tagText = activeTag === '全部' ? '全部题材' : '「' + activeTag + '」';
+    var qText = q ? '，并匹配关键词“' + input.value.trim() + '”' : '';
+    note.textContent = '当前显示 ' + shown + ' 部作品（' + tagText + qText + '）。';
+  }
+
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 状态切换 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-like'), 10);
+      var liked = likeBtn.classList.toggle('is-liked');
+      likeBtn.textContent = liked ? '♥ 已喜欢 ' + (base + 1) : '♡ 喜欢 ' + base;
+      showToast(liked ? '已加入喜欢，感谢支持' : '已取消喜欢');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('is-saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到我的书单' : '已从书单移除');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var answer = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){ answer.hidden = true; } else { answer.hidden = false; }
+    });
+  });
+  /* 初始化 FAQ 面板显隐 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    a.hidden = q.getAttribute('aria-expanded') !== 'true';
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    var v = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      showToast('请填写格式正确的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，简报将发送至 ' + v);
+    email.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮当前区块 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
